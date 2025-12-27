@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("kod")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+011e42e5658da2f6ca308abf1d79ed33c49f165e")]
 [assembly: System.Reflection.AssemblyProductAttribute("kod")]
 [assembly: System.Reflection.AssemblyTitleAttribute("kod")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
