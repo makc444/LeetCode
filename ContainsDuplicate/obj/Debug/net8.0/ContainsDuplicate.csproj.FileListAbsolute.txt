@@ -1,4 +1,0 @@
-D:\CSharp\Test\Test_1\ConsoleApp1\ContainsDuplicate\obj\Debug\net8.0\ContainsDuplicate.GeneratedMSBuildEditorConfig.editorconfig
-D:\CSharp\Test\Test_1\ConsoleApp1\ContainsDuplicate\obj\Debug\net8.0\ContainsDuplicate.AssemblyInfoInputs.cache
-D:\CSharp\Test\Test_1\ConsoleApp1\ContainsDuplicate\obj\Debug\net8.0\ContainsDuplicate.AssemblyInfo.cs
-D:\CSharp\Test\Test_1\ConsoleApp1\ContainsDuplicate\obj\Debug\net8.0\ContainsDuplicate.csproj.CoreCompileInputs.cache
