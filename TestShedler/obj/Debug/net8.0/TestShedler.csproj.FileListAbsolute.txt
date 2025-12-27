@@ -1,0 +1,14 @@
+D:\CSharp\Test\Test_1\ConsoleApp1\TestShedler\obj\Debug\net8.0\TestShedler.GeneratedMSBuildEditorConfig.editorconfig
+D:\CSharp\Test\Test_1\ConsoleApp1\TestShedler\obj\Debug\net8.0\TestShedler.AssemblyInfoInputs.cache
+D:\CSharp\Test\Test_1\ConsoleApp1\TestShedler\obj\Debug\net8.0\TestShedler.AssemblyInfo.cs
+D:\CSharp\Test\Test_1\ConsoleApp1\TestShedler\obj\Debug\net8.0\TestShedler.csproj.CoreCompileInputs.cache
+D:\CSharp\Test\Test_1\ConsoleApp1\TestShedler\bin\Debug\net8.0\TestShedler.exe
+D:\CSharp\Test\Test_1\ConsoleApp1\TestShedler\bin\Debug\net8.0\TestShedler.deps.json
+D:\CSharp\Test\Test_1\ConsoleApp1\TestShedler\bin\Debug\net8.0\TestShedler.runtimeconfig.json
+D:\CSharp\Test\Test_1\ConsoleApp1\TestShedler\bin\Debug\net8.0\TestShedler.dll
+D:\CSharp\Test\Test_1\ConsoleApp1\TestShedler\bin\Debug\net8.0\TestShedler.pdb
+D:\CSharp\Test\Test_1\ConsoleApp1\TestShedler\obj\Debug\net8.0\TestShedler.dll
+D:\CSharp\Test\Test_1\ConsoleApp1\TestShedler\obj\Debug\net8.0\refint\TestShedler.dll
+D:\CSharp\Test\Test_1\ConsoleApp1\TestShedler\obj\Debug\net8.0\TestShedler.pdb
+D:\CSharp\Test\Test_1\ConsoleApp1\TestShedler\obj\Debug\net8.0\TestShedler.genruntimeconfig.cache
+D:\CSharp\Test\Test_1\ConsoleApp1\TestShedler\obj\Debug\net8.0\ref\TestShedler.dll

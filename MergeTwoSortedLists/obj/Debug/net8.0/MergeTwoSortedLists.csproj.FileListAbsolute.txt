@@ -1,0 +1,14 @@
+D:\CSharp\Test\Test_1\ConsoleApp1\MergeTwoSortedLists\bin\Debug\net8.0\MergeTwoSortedLists.exe
+D:\CSharp\Test\Test_1\ConsoleApp1\MergeTwoSortedLists\bin\Debug\net8.0\MergeTwoSortedLists.deps.json
+D:\CSharp\Test\Test_1\ConsoleApp1\MergeTwoSortedLists\bin\Debug\net8.0\MergeTwoSortedLists.runtimeconfig.json
+D:\CSharp\Test\Test_1\ConsoleApp1\MergeTwoSortedLists\bin\Debug\net8.0\MergeTwoSortedLists.dll
+D:\CSharp\Test\Test_1\ConsoleApp1\MergeTwoSortedLists\bin\Debug\net8.0\MergeTwoSortedLists.pdb
+D:\CSharp\Test\Test_1\ConsoleApp1\MergeTwoSortedLists\obj\Debug\net8.0\MergeTwoSortedLists.GeneratedMSBuildEditorConfig.editorconfig
+D:\CSharp\Test\Test_1\ConsoleApp1\MergeTwoSortedLists\obj\Debug\net8.0\MergeTwoSortedLists.AssemblyInfoInputs.cache
+D:\CSharp\Test\Test_1\ConsoleApp1\MergeTwoSortedLists\obj\Debug\net8.0\MergeTwoSortedLists.AssemblyInfo.cs
+D:\CSharp\Test\Test_1\ConsoleApp1\MergeTwoSortedLists\obj\Debug\net8.0\MergeTwoSortedLists.csproj.CoreCompileInputs.cache
+D:\CSharp\Test\Test_1\ConsoleApp1\MergeTwoSortedLists\obj\Debug\net8.0\MergeTwoSortedLists.dll
+D:\CSharp\Test\Test_1\ConsoleApp1\MergeTwoSortedLists\obj\Debug\net8.0\refint\MergeTwoSortedLists.dll
+D:\CSharp\Test\Test_1\ConsoleApp1\MergeTwoSortedLists\obj\Debug\net8.0\MergeTwoSortedLists.pdb
+D:\CSharp\Test\Test_1\ConsoleApp1\MergeTwoSortedLists\obj\Debug\net8.0\MergeTwoSortedLists.genruntimeconfig.cache
+D:\CSharp\Test\Test_1\ConsoleApp1\MergeTwoSortedLists\obj\Debug\net8.0\ref\MergeTwoSortedLists.dll

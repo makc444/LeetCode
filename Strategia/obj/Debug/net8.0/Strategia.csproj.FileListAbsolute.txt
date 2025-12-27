@@ -1,0 +1,14 @@
+D:\CSharp\Test\Test_1\ConsoleApp1\Strategia\bin\Debug\net8.0\Strategia.exe
+D:\CSharp\Test\Test_1\ConsoleApp1\Strategia\bin\Debug\net8.0\Strategia.deps.json
+D:\CSharp\Test\Test_1\ConsoleApp1\Strategia\bin\Debug\net8.0\Strategia.runtimeconfig.json
+D:\CSharp\Test\Test_1\ConsoleApp1\Strategia\bin\Debug\net8.0\Strategia.dll
+D:\CSharp\Test\Test_1\ConsoleApp1\Strategia\bin\Debug\net8.0\Strategia.pdb
+D:\CSharp\Test\Test_1\ConsoleApp1\Strategia\obj\Debug\net8.0\Strategia.GeneratedMSBuildEditorConfig.editorconfig
+D:\CSharp\Test\Test_1\ConsoleApp1\Strategia\obj\Debug\net8.0\Strategia.AssemblyInfoInputs.cache
+D:\CSharp\Test\Test_1\ConsoleApp1\Strategia\obj\Debug\net8.0\Strategia.AssemblyInfo.cs
+D:\CSharp\Test\Test_1\ConsoleApp1\Strategia\obj\Debug\net8.0\Strategia.csproj.CoreCompileInputs.cache
+D:\CSharp\Test\Test_1\ConsoleApp1\Strategia\obj\Debug\net8.0\Strategia.dll
+D:\CSharp\Test\Test_1\ConsoleApp1\Strategia\obj\Debug\net8.0\refint\Strategia.dll
+D:\CSharp\Test\Test_1\ConsoleApp1\Strategia\obj\Debug\net8.0\Strategia.pdb
+D:\CSharp\Test\Test_1\ConsoleApp1\Strategia\obj\Debug\net8.0\Strategia.genruntimeconfig.cache
+D:\CSharp\Test\Test_1\ConsoleApp1\Strategia\obj\Debug\net8.0\ref\Strategia.dll
