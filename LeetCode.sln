@@ -41,6 +41,8 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Хрень", "Хрень", 
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "LINQ", "LINQ", "{4A459A12-369E-468B-BFF6-E506942EC961}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BestTimeToBuyAndSellStock", "BestTimeToBuyAndSellStock\BestTimeToBuyAndSellStock.csproj", "{C6FF7C6B-03DB-44C6-9155-BEB18E12DBA0}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -111,6 +113,10 @@ Global
 		{6085803B-3D43-4CE7-9572-DD8580D21D5F}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{6085803B-3D43-4CE7-9572-DD8580D21D5F}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{6085803B-3D43-4CE7-9572-DD8580D21D5F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C6FF7C6B-03DB-44C6-9155-BEB18E12DBA0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C6FF7C6B-03DB-44C6-9155-BEB18E12DBA0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C6FF7C6B-03DB-44C6-9155-BEB18E12DBA0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C6FF7C6B-03DB-44C6-9155-BEB18E12DBA0}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

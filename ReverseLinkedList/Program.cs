@@ -33,8 +33,18 @@ public class Solution
 {
     public ListNode ReverseList(ListNode head)
     {
-        if (head.next == null)
-            return 
+        ListNode end = new ListNode();
+        ListNode link = end;
+        
+        if (head == null)
+            return end;
+        
+
+        while (head != null)
+        {
+            
+        }
+        
         return ListNode;
     }
 }
@@ -43,6 +53,16 @@ internal class Program
 {
     public static void Main(string[] args)
     {
+        var list = new Solution();
+        var list1 = new ListNode(0,
+                        new ListNode(1, new ListNode(2, 
+                            new ListNode(3, new ListNode(4)))));
+        var list2 = new ListNode(0,
+            new ListNode(1, new ListNode(2, 
+                new ListNode(3, new ListNode(4)))));
+        list.ReverseList(list1);
+        list.ReverseList(list2);
+        
         Console.WriteLine("Hello, World!");
     }
 }
