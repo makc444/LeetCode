@@ -45,7 +45,7 @@ public class Solution
             
         }
         
-        return ListNode;
+        return end;
     }
 }
 
