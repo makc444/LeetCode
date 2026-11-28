@@ -7,10 +7,6 @@ public class Solution {
     {
         var num = new[] {0};
         var stringBuilder = new StringBuilder();
-        if(digits.Length == 0)
-        {
-            return num;
-        }
 
         foreach (var value in digits)
         {
