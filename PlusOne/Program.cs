@@ -1,12 +1,25 @@
 ﻿using System;
+using System.Text;
+using System.Linq;
 
 public class Solution {
-    public int[] PlusOne(int[] digits) {
+    public int[] PlusOne(int[] digits)
+    {
+        var num = new[] {0};
+        var stringBuilder = new StringBuilder();
         if(digits.Length == 0)
         {
-            return null;
+            return num;
         }
-        return null;
+
+        foreach (var value in digits)
+        {
+            stringBuilder.Append(value);
+        }
+        int perem = int.Parse(stringBuilder.ToString());
+        perem++;
+        num = perem.ToString().Select(c => c - '0').ToArray();
+        return num;
     }
 }
 
@@ -16,6 +29,10 @@ internal class Program
     {
         var num = new int[] { 1, 2, 4 };
         var plus = new Solution();
-        Console.WriteLine(plus.PlusOne(num));
+        var p = plus.PlusOne(num);
+        foreach (var valiy in p)
+        {
+            Console.WriteLine(valiy);
+        }
     }
 }
