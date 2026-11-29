@@ -1,10 +1,9 @@
 ﻿using System;
-using System.Text;
-using System.Linq;
 
 public class Solution {
     public int StrStr(string haystack, string needle)
     {
+        
         return -1;
     }
 }
