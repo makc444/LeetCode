@@ -5,17 +5,18 @@ using System.Linq;
 public class Solution {
     public int[] PlusOne(int[] digits)
     {
-        var num = new[] {0};
-        var stringBuilder = new StringBuilder();
-
-        foreach (var value in digits)
+        for (int i = digits.Length - 1; i >= 0; i--)
         {
-            stringBuilder.Append(value);
+            if (digits[i] < 9)
+            {
+                digits[i]++;
+                return digits;
+            }
+            digits[i] = 0;
         }
-        int perem = int.Parse(stringBuilder.ToString());
-        perem++;
-        num = perem.ToString().Select(c => c - '0').ToArray();
-        return num;
+        var result = new int[digits.Length + 1];
+        result[0] = 1;
+        return result;
     }
 }
 
@@ -23,12 +24,12 @@ internal class Program
 {
     public static void Main(string[] args)
     {
-        var num = new int[] { 1, 2, 4 };
+        var num = new int[] { 9, 9, 9};
         var plus = new Solution();
         var p = plus.PlusOne(num);
-        foreach (var valiy in p)
+        foreach (var value in p)
         {
-            Console.WriteLine(valiy);
+            Console.WriteLine(value);
         }
     }
 }
