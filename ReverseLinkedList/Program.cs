@@ -18,37 +18,6 @@ Constraints:
 0 <= The length of the list <= 1000.
 -1000 <= Node.val <= 1000
 */
-public class ListNode
-{
-    public int val;
-    public ListNode next;
-
-    public ListNode(int val = 0, ListNode next = null)
-    {
-        this.val = val;
-        this.next = next;
-    }
-}
-public class Solution
-{
-    public ListNode ReverseList(ListNode head)
-    {
-        ListNode end = new ListNode();
-        ListNode link = end;
-        
-        if (head == null)
-            return end;
-        
-
-        while (head != null)
-        {
-            
-        }
-        
-        return end;
-    }
-}
-
 internal class Program
 {
     public static void Main(string[] args)
