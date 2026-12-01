@@ -5,7 +5,7 @@ internal class Program
     public static void Main(string[] args)
     {
         var plus = new Solution();
-        var num = plus.MySqrt(2147395600);
+        var num = plus.MySqrt(15);
         Console.WriteLine(num);
     }
 }
