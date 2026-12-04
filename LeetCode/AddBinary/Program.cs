@@ -22,15 +22,6 @@ public class Solution {
             
         }
         return res;
-        /*while (firstStr > 0 || secondStr > 0)
-        {
-            if ((a[firstStr] == 1 && b[secondStr] == 0) || (a[firstStr] == 0 && b[secondStr] == 1))
-            {
-                result[firstStr] = "1";
-            }
-            firstStr--;
-            secondStr--;
-        }*/
     }
 }
 internal class Program
