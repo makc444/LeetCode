@@ -1,27 +1,27 @@
 ﻿using System;
+using System.Text;
+
 public class Solution {
     public string AddBinary(string a, string b) {
         var firstStr = a.Length - 1;
         var secondStr = b.Length - 1;
-        var result = "";
-        var res = "";
-        if (firstStr >= secondStr)
+        int rank = 0; // разряд, по которому идет счёт
+        var res = new StringBuilder();
+        while (firstStr >= 0 || secondStr >= 0 || rank > 0)
         {
-            result = a;
-        }
-        else
-        {
-            result = b + 1;
-        }
-        for (int i = result.Length - 1; i >= 0; i--)
-        {
-            if (a[i] == '0' || b[i] == '0')
+            int sum = rank;
+            if (firstStr >= 0)
             {
-                res = result.Insert(i, "1");
+                sum += a[firstStr--] - '0';
             }
-            
+
+            if (secondStr >= 0)
+            {
+                sum += a[secondStr--] - '0';
+            }
+            res.Insert(0, sum);// ToDo
         }
-        return res;
+        return res.ToString();
     }
 }
 internal class Program
