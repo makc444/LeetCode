@@ -17,9 +17,10 @@ public class Solution {
 
             if (secondStr >= 0)
             {
-                sum += a[secondStr--] - '0';
+                sum += b[secondStr--] - '0';
             }
-            res.Insert(0, sum);// ToDo
+            res.Insert(0, (char)('0' + (sum % 2)));
+            rank = sum / 2;
         }
         return res.ToString();
     }
@@ -29,7 +30,7 @@ internal class Program
     public static void Main(string[] args)
     {
         var instance = new Solution();
-        var result = instance.AddBinary("1010","1011");
+        var result = instance.AddBinary("101000","1011000");
         Console.WriteLine(result);
     }
 }
