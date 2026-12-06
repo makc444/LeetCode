@@ -53,6 +53,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ValidParentheses", "LeetCod
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AddBinary", "LeetCode\AddBinary\AddBinary.csproj", "{40CED05B-1A68-4213-9B64-EC728581493D}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LinkedListCycle", "LeetCode\LinkedListCycle\LinkedListCycle.csproj", "{12BFA212-4566-40CE-BC63-286E97B9EB72}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -143,6 +145,10 @@ Global
 		{40CED05B-1A68-4213-9B64-EC728581493D}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{40CED05B-1A68-4213-9B64-EC728581493D}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{40CED05B-1A68-4213-9B64-EC728581493D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{12BFA212-4566-40CE-BC63-286E97B9EB72}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{12BFA212-4566-40CE-BC63-286E97B9EB72}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{12BFA212-4566-40CE-BC63-286E97B9EB72}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{12BFA212-4566-40CE-BC63-286E97B9EB72}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -172,5 +178,6 @@ Global
 		{419AF3CE-DB1D-41E6-AD71-1685443D3DAC} = {E1C67783-DEC1-4AD5-AC61-111B7B3FB0B5}
 		{0428B6FD-A204-40C4-B9D0-6478E13349B1} = {E1C67783-DEC1-4AD5-AC61-111B7B3FB0B5}
 		{40CED05B-1A68-4213-9B64-EC728581493D} = {E1C67783-DEC1-4AD5-AC61-111B7B3FB0B5}
+		{12BFA212-4566-40CE-BC63-286E97B9EB72} = {E1C67783-DEC1-4AD5-AC61-111B7B3FB0B5}
 	EndGlobalSection
 EndGlobal
